@@ -2,6 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20308262.svg)](https://doi.org/10.5281/zenodo.20308262)
 [![Paper](https://img.shields.io/badge/Paper-Materials%20Today%20Bio-blue)](https://doi.org/10.1016/j.mtbio.2026.103377)
+[![Canonical workstream CI](https://github.com/andtoni/growth-tunnel-analysis/actions/workflows/workstream-standard.yml/badge.svg)](https://github.com/andtoni/growth-tunnel-analysis/actions/workflows/workstream-standard.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--1601--4103-green)](https://orcid.org/0000-0002-1601-4103)
